@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Electrician Dallas TX – 24/7 Emergency Service. Panel upgrades, EV chargers, rewiring. Same-day repairs. (214) 555-0123">
+  <title>ProLine Electric | #1 Dallas Electrician | 24/7 Emergency Service</title>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root { 
+      --primary: #0066cc; 
+      --electric: #ffcc00; 
+      --dark: #111; 
+      --gray: #f8f9fa; 
+    }
+    
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+    }
+    
+    html {
+      font-size: 16px;
+    }
+    
+    body { 
+      font-family: 'Open Sans', sans-serif; 
+      line-height: 1.6; 
+      color: #333; 
+      overflow-x: hidden; 
+    }
+    
+    .container { 
+      max-width: 1280px; 
+      margin: 0 auto; 
+      padding: 0 20px; 
+      width: 100%; 
+    }
+    
+    h1, h2, h3, h4 { 
+      font-family: 'Montserrat', sans-serif; 
+      font-weight: 800; 
+    }
+    
+    img { 
+      max-width: 100%; 
+      height: auto; 
+      display: block; 
+    }
+
+    /* Mobile-First Responsive Header */
+    .topbar { 
+      background: #000; 
+      padding: 8px 0; 
+      font-size: 0.8rem; 
+      overflow: hidden;
+    }
+    
+    .topbar .container {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      text-align: center;
+    }
+    
+    @media (min-width: 768px) {
+      .topbar .container {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+    
+    .topbar a { 
+      color: var(--electric); 
+      text-decoration: none; 
+    }
+    
+    /* Header */
+    header { 
+      background: var(--dark); 
+      color: white; 
+      position: fixed; 
+      width: 100%; 
+      top: 0; 
+      z-index: 1000; 
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+    }
+    
+    .header-main { 
+      padding: 15px 0; 
+      display: flex; 
+      flex-direction: column;
+      gap: 15px;
+      align-items: center; 
+    }
+    
+    @media (min-width: 768px) {
+      .header-main {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0;
+      }
+    }
+    
+    .logo { 
+      text-align: center;
+    }
+    
+    .logo h1 { 
+      font-size: 1.8rem; 
+      color: var(--electric); 
+      line-height: 1.2;
+    }
+    
+    @media (min-width: 768px) {
+      .logo h1 {
+        font-size: 2.2rem;
+      }
+    }
+    
+    .logo span { 
+      color: white; 
+    }
+    
+    .logo > div {
+      font-size: 0.8rem;
+      opacity: 0.9;
+    }
+    
+    @media (min-width: 768px) {
+      .logo > div {
+        font-size: 0.95rem;
+      }
+    }
+    
+    .phone-header { 
+      background: var(--electric); 
+      color: var(--dark); 
+      padding: 12px 25px; 
+      border-radius: 50px; 
+      font-weight: bold; 
+      font-size: 1.1rem; 
+      white-space: nowrap;
+    }
+    
+    @media (min-width: 768px) {
+      .phone-header {
+        padding: 14px 35px;
+        font-size: 1.3rem;
+      }
+    }
+    
+    .phone-header a { 
+      color: var(--dark); 
+      text-decoration: none; 
+    }
+
+    /* Floating Button */
+    .float-btn {
+      position: fixed; 
+      bottom: 20px; 
+      right: 20px; 
+      background: var(--electric); 
+      color: var(--dark);
+      width: 60px; 
+      height: 60px; 
+      border-radius: 50%; 
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      font-size: 1.5rem; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      z-index: 999;
+      animation: pulse 2s infinite;
+      text-decoration: none;
+    }
+    
+    @media (min-width: 768px) {
+      .float-btn {
+        width: 65px;
+        height: 65px;
+        font-size: 1.8rem;
+      }
+    }
+    
+    @keyframes pulse { 
+      0% { box-shadow: 0 0 0 0 rgba(255,204,0,0.7); } 
+      70% { box-shadow: 0 0 0 15px rgba(255,204,0,0); } 
+      100% { box-shadow: 0 0 0 0 rgba(255,204,0,0); } 
+    }
+
+    /* Hero Section - Mobile First */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('https://images.unsplash.com/photo-1581092160607-39baf5b79f4a?w=1600') center/cover;
+      color: white; 
+      text-align: center; 
+      padding: 180px 20px 80px;
+      margin-top: 70px;
+    }
+    
+    @media (min-width: 768px) {
+      .hero {
+        padding: 200px 20px 140px;
+        margin-top: 0;
+      }
+    }
+    
+    .hero h1 { 
+      font-size: 2.2rem; 
+      text-shadow: 0 4px 15px rgba(0,0,0,0.8); 
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    
+    @media (min-width: 768px) {
+      .hero h1 {
+        font-size: 3.5rem;
+      }
+    }
+    
+    @media (min-width: 1200px) {
+      .hero h1 {
+        font-size: 4rem;
+      }
+    }
+    
+    .hero .tagline { 
+      font-size: 1.2rem; 
+      color: var(--electric); 
+      margin: 20px 0; 
+    }
+    
+    @media (min-width: 768px) {
+      .hero .tagline {
+        font-size: 1.7rem;
+      }
+    }
+    
+    .btn-cta { 
+      display: inline-block; 
+      background: var(--electric); 
+      color: var(--dark); 
+      padding: 16px 25px; 
+      font-size: 1.1rem; 
+      font-weight: bold; 
+      border-radius: 50px; 
+      margin: 10px 0; 
+      text-decoration: none;
+      width: 100%;
+      max-width: 300px;
+    }
+    
+    @media (min-width: 768px) {
+      .btn-cta {
+        padding: 20px 45px;
+        font-size: 1.5rem;
+        width: auto;
+        margin: 15px;
+      }
+    }
+    
+    .hero-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin: 30px 0;
+    }
+    
+    @media (min-width: 768px) {
+      .hero-buttons {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+      }
+    }
+    
+    .hero p:last-child {
+      font-size: 1.1rem;
+      margin-top: 20px;
+    }
+    
+    @media (min-width: 768px) {
+      .hero p:last-child {
+        font-size: 1.4rem;
+      }
+    }
+
+    /* Sections */
+    section { 
+      padding: 60px 0; 
+    }
+    
+    @media (min-width: 768px) {
+      section {
+        padding: 100px 0;
+      }
+    }
+    
+    .alt { 
+      background: var(--gray); 
+    }
+    
+    .center { 
+      text-align: center; 
+    }
+
+    /* Trust Badges */
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      font-size: 0.9rem;
+    }
+    
+    @media (min-width: 768px) {
+      .trust-badges {
+        font-size: 1.1rem;
+        gap: 40px;
+      }
+    }
+    
+    .trust-badges > div {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Grid Layout */
+    .grid { 
+      display: grid; 
+      grid-template-columns: 1fr;
+      gap: 25px; 
+      margin-top: 40px;
+    }
+    
+    @media (min-width: 640px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    @media (min-width: 1024px) {
+      .grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+        margin-top: 60px;
+      }
+    }
+    
+    .card { 
+      background: white; 
+      padding: 30px; 
+      border-radius: 15px; 
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08); 
+      text-align: center; 
+      transition: 0.3s; 
+    }
+    
+    @media (min-width: 768px) {
+      .card {
+        padding: 40px;
+      }
+    }
+    
+    .card:hover { 
+      transform: translateY(-10px); 
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+    
+    .card i { 
+      font-size: 2.5rem; 
+      color: var(--primary); 
+      margin-bottom: 20px; 
+    }
+    
+    @media (min-width: 768px) {
+      .card i {
+        font-size: 3.5rem;
+        margin-bottom: 25px;
+      }
+    }
+    
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+    }
+    
+    @media (min-width: 768px) {
+      .card h3 {
+        font-size: 1.5rem;
+      }
+    }
+
+    /* Counters */
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    @media (min-width: 768px) {
+      .counter-grid {
+        grid-template-columns: repeat(4, 1fr);
+        margin-top: 70px;
+      }
+    }
+    
+    .counter { 
+      font-size: 2.5rem; 
+      font-weight: 800; 
+      color: var(--primary); 
+    }
+    
+    @media (min-width: 768px) {
+      .counter {
+        font-size: 3rem;
+      }
+    }
+
+    /* Reviews Carousel */
+    .review-carousel { 
+      display: flex; 
+      overflow-x: auto; 
+      gap: 20px; 
+      padding: 20px 0; 
+      scrollbar-width: none; 
+      -ms-overflow-style: none;
+    }
+    
+    .review-carousel::-webkit-scrollbar {
+      display: none;
+    }
+    
+    .review-card { 
+      min-width: 280px; 
+      background: white; 
+      padding: 25px; 
+      border-radius: 12px; 
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08); 
+      flex-shrink: 0;
+    }
+    
+    @media (min-width: 768px) {
+      .review-card {
+        min-width: 380px;
+        padding: 30px;
+      }
+    }
+
+    /* FAQ */
+    .faq-item { 
+      background: white; 
+      margin: 15px 0; 
+      border-radius: 10px; 
+      overflow: hidden; 
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+    }
+    
+    .faq-question {
+      background: var(--primary); 
+      color: white; 
+      padding: 18px; 
+      cursor: pointer; 
+      font-weight: 600; 
+      display: flex; 
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1rem;
+    }
+    
+    @media (min-width: 768px) {
+      .faq-question {
+        padding: 20px;
+        font-size: 1.1rem;
+      }
+    }
+    
+    .faq-answer { 
+      padding: 0 18px; 
+      max-height: 0; 
+      overflow: hidden; 
+      transition: max-height 0.5s ease; 
+      background: #f8f9fa; 
+    }
+    
+    .faq-answer p { 
+      padding: 18px 0; 
+    }
+
+    /* Form */
+    .form-container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      color: #333;
+      padding: 30px;
+      border-radius: 15px;
+    }
+    
+    @media (min-width: 768px) {
+      .form-container {
+        padding: 50px;
+        border-radius: 20px;
+      }
+    }
+    
+    .form-container input,
+    .form-container select,
+    .form-container textarea {
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      font-family: 'Open Sans', sans-serif;
+    }
+    
+    .form-container button {
+      background: var(--electric);
+      color: var(--dark);
+      padding: 18px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 50px;
+      width: 100%;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    
+    @media (min-width: 768px) {
+      .form-container button {
+        font-size: 1.5rem;
+        padding: 20px;
+      }
+    }
+
+    /* Headings Responsive */
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+    
+    @media (min-width: 768px) {
+      h2 {
+        font-size: 2.5rem;
+      }
+    }
+    
+    .section-subtitle {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: 0 auto 30px;
+    }
+    
+    @media (min-width: 768px) {
+      .section-subtitle {
+        font-size: 1.3rem;
+        margin-bottom: 40px;
+      }
+    }
+
+    /* Footer */
+    footer { 
+      background: var(--dark); 
+      color: #aaa; 
+      padding: 50px 0 30px; 
+      text-align: center; 
+      font-size: 0.9rem;
+    }
+    
+    @media (min-width: 768px) {
+      footer {
+        padding: 80px 0 30px;
+        font-size: 1rem;
+      }
+    }
+    
+    footer a { 
+      color: var(--electric); 
+      text-decoration: none;
+    }
+    
+    footer p {
+      margin-bottom: 15px;
+    }
+    
+    /* Utility Classes */
+    .mb-20 { margin-bottom: 20px; }
+    .mt-30 { margin-top: 30px; }
+    
+  </style>
+</head>
+<body>
+
+  <!-- Floating Call Button (Mobile) -->
+  <a href="tel:+12145550123" class="float-btn" aria-label="Call Now">
+    <i class="fas fa-phone"></i>
+  </a>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container">
+      <div>
+        <i class="fas fa-phone"></i> (214) 555-0123 
+        <i class="fas fa-envelope"></i> service@prolineelectricdfw.com
+      </div>
+      <div>
+        License #TECL36789 | Open 24/7 | Same-Day Service
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-main">
+      <div class="logo">
+        <h1>ProLine<span>Electric</span></h1>
+        <div>Dallas–Fort Worth Master Electrician</div>
+      </div>
+      <div class="phone-header">
+        <a href="tel:+12145550123">
+          <i class="fas fa-phone"></i> (214) 555-0123
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container" data-aos="fade-up">
+      <h1>Licensed Dallas Electrician<br>
+        <span style="color: var(--electric);">
+          24/7 Emergency Service • Same-Day Repairs
+        </span>
+      </h1>
+      <p class="tagline">Panel Upgrades • EV Chargers • Rewiring • Lighting • Surge Protection</p>
+      
+      <div class="hero-buttons">
+        <a href="tel:+12145550123" class="btn-cta">
+          <i class="fas fa-phone"></i> Call (214) 555-0123
+        </a>
+        <a href="#quote" class="btn-cta">
+          Free Quote in 60 Seconds →
+        </a>
+      </div>
+      
+      <p>No Trip Fees • Upfront Pricing • 2-Year Warranty on All Work</p>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="center alt" data-aos="fade-up">
+    <div class="container">
+      <div class="trust-badges">
+        <div>
+          <i class="fas fa-certificate" style="color: var(--electric);"></i>
+          Master License #TECL36789
+        </div>
+        <div>
+          <i class="fas fa-shield-alt"></i>
+          $2M Insured & Bonded
+        </div>
+        <div>
+          <i class="fas fa-star" style="color: var(--electric);"></i>
+          842 Google Reviews (4.9/5)
+        </div>
+        <div>
+          <i class="fas fa-tools"></i>
+          12+ Years Serving DFW
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services center">
+    <div class="container" data-aos="fade-up">
+      <h2>Electrical Services Dallas Homeowners Trust</h2>
+      <p class="section-subtitle">We fix it today or you don’t pay the service call fee.</p>
+      
+      <div class="grid">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-bolt"></i>
+          <h3>24/7 Emergency Repairs</h3>
+          <p>Outlets sparking? Power out? We’re there in &lt;90 min.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-home"></i>
+          <h3>Whole-Home Rewiring</h3>
+          <p>Upgrade old wiring safely & up to code.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-charging-station"></i>
+          <h3>EV Charger Installation</h3>
+          <p>Tesla, Rivian, Ford – Level 2 hardwired.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="400">
+          <i class="fas fa-lightbulb"></i>
+          <h3>Interior & Landscape Lighting</h3>
+          <p>Recessed, chandeliers, security lighting.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="500">
+          <i class="fas fa-server"></i>
+          <h3>Panel Upgrades</h3>
+          <p>100A → 200A/400A + generator ready.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="600">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Whole-House Surge Protection</h3>
+          <p>Protect your electronics from Texas storms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us + Counters -->
+  <section class="center alt">
+    <div class="container" data-aos="fade-up">
+      <h2>Why Dallas Homeowners Choose ProLine</h2>
+      <div class="counter-grid">
+        <div data-aos="zoom-in">
+          <h3 class="counter" data-target="842">0</h3>
+          <p>Google Reviews</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="200">
+          <h3 class="counter" data-target="12">0</h3>
+          <p>Years in Business</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="400">
+          <h3 class="counter" data-target="4580">0</h3>
+          <p>Jobs Completed</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="600">
+          <h3 class="counter" data-target="100">0</h3>
+          <p>% Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Carousel -->
+  <section class="center">
+    <div class="container" data-aos="fade-up">
+      <h2>Recent 5-Star Google Reviews</h2>
+      <div class="review-carousel">
+        <div class="review-card">
+          <p>“Came out at 2am during the freeze. Fixed our heat in 30 min. Lifesavers!”<br>
+          <strong>– Sarah K., Plano</strong></p>
+          <p style="color: var(--electric); margin-top: 15px;">★★★★★</p>
+        </div>
+        <div class="review-card">
+          <p>“Honest, clean, and fast. Replaced my 60-year-old panel in one day.”<br>
+          <strong>– Robert M., University Park</strong></p>
+          <p style="color: var(--electric); margin-top: 15px;">★★★★★</p>
+        </div>
+        <div class="review-card">
+          <p>“Best price on Tesla charger install. Highly recommend!”<br>
+          <strong>– James L., Frisco</strong></p>
+          <p style="color: var(--electric); margin-top: 15px;">★★★★★</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="center alt">
+    <div class="container" data-aos="fade-up">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-container" style="max-width: 900px; margin: 0 auto;">
+        <div class="faq-item">
+          <div class="faq-question">
+            How fast can you get here?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Most emergencies under 90 minutes. Non-emergencies same or next day.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Are you licensed and insured?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes – Master License #TECL36789 + $2 million liability insurance.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Do you offer financing?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes – 0% interest for 18 months on panel upgrades & EV chargers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Form -->
+  <section class="center" style="background: var(--dark); color: white; padding: 80px 0;">
+    <div class="container" data-aos="fade-up">
+      <h2 style="color: var(--electric); font-size: 2rem; margin-bottom: 20px;">
+        Get Your Free Quote in 60 Seconds
+      </h2>
+      <p class="section-subtitle" style="color: white;">
+        No obligation • Same-day response guaranteed
+      </p>
+      
+      <form class="form-container" onsubmit="alert('Got it! We\\'ll call you in <5 min'); return false;">
+        <input type="text" placeholder="Name" required>
+        <input type="tel" placeholder="Phone" required>
+        <select required>
+          <option value="">Select Service</option>
+          <option value="Emergency">Emergency</option>
+          <option value="Panel Upgrade">Panel Upgrade</option>
+          <option value="EV Charger">EV Charger</option>
+          <option value="Lighting">Lighting</option>
+          <option value="Rewiring">Rewiring</option>
+        </select>
+        <textarea placeholder="Project details (optional)" rows="4"></textarea>
+        <button type="submit">Get My Free Quote →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="mb-20">
+        <strong>ProLine Electric LLC</strong> • Master License #TECL36789 • Dallas, TX
+      </p>
+      <p>© 2025 ProLine Electric. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Initialize AOS
+    AOS.init({ 
+      once: true, 
+      duration: 1000,
+      offset: 100,
+      disable: 'mobile'
+    });
+
+    // Re-enable AOS on mobile after initial load
+    window.addEventListener('load', function() {
+      AOS.refresh();
+    });
+
+    // Counter animation
+    const counters = document.querySelectorAll('.counter');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = parseInt(entry.target.getAttribute('data-target'));
+          let count = 0;
+          const increment = target / 80;
+          const timer = setInterval(() => {
+            count += increment;
+            if (count >= target) { 
+              entry.target.textContent = target.toLocaleString() + (target === 100 ? '%' : '+'); 
+              clearInterval(timer); 
+            } else {
+              entry.target.textContent = Math.floor(count).toLocaleString() + '+';
+            }
+          }, 30);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    
+    counters.forEach(counter => observer.observe(counter));
+
+    // FAQ toggle
+    document.querySelectorAll('.faq-question').forEach(item => {
+      item.addEventListener('click', () => {
+        const answer = item.nextElementSibling;
+        const icon = item.querySelector('i');
+        
+        // Close all other FAQ answers
+        document.querySelectorAll('.faq-answer').forEach(otherAnswer => {
+          if (otherAnswer !== answer) {
+            otherAnswer.style.maxHeight = null;
+            const otherIcon = otherAnswer.previousElementSibling.querySelector('i');
+            otherIcon.classList.remove('fa-chevron-up');
+            otherIcon.classList.add('fa-chevron-down');
+          }
+        });
+        
+        // Toggle current answer
+        if (answer.style.maxHeight) {
+          answer.style.maxHeight = null;
+          icon.classList.remove('fa-chevron-up');
+          icon.classList.add('fa-chevron-down');
+        } else {
+          answer.style.maxHeight = answer.scrollHeight + "px";
+          icon.classList.remove('fa-chevron-down');
+          icon.classList.add('fa-chevron-up');
+        }
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href !== '#') {
+          e.preventDefault();
+          const targetElement = document.querySelector(href);
+          if (targetElement) {
+            window.scrollTo({
+              top: targetElement.offsetTop - 80,
+              behavior: 'smooth'
+            });
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
